@@ -3,7 +3,7 @@ Ur mom
 **Ur mom**
 # Ur mom
 ## Ur mom
-[Ur mom] (https://commonmark.org/help/)
+[Ur mom](https://commonmark.org/help/)
 
 ![Doggo sitting in grass](./dog.jpg)
 
